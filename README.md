@@ -4,12 +4,9 @@ A responsive, multi-section portfolio built with semantic HTML, CSS, and vanilla
 
 ## Run locally
 
-Because the contact endpoint is a serverless function, use Vercel CLI for a complete local preview:
+Because the contact endpoint is a serverless function, use Github & Netlify for a complete local preview:
 
-```bash
-npm install -g vercel
-vercel dev
-```
+Live site using Github - https://karan-veer-pal.github.io/Portfolio/
 
 Or open `index.html` directly for a static preview. The portfolio sections, theme switcher, skill filters, project filters, workflow explorer, navigation, resume download, and animations work without a backend. The contact form requires deployment/configuration of `/api/contact`.
 
